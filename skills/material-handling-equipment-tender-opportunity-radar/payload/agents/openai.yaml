@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "搬运设备招投标采购机会雷达"
+display_name_en: "Material Handling Equipment Tender Opportunity Radar"
+short_description: "查询厂矿、仓库配送中心、生产园区与物流园的叉车、电动搬运车、堆高机、AGV/AMR无人搬运车等物料搬运设备本体采购机会，按设备类型、采购形态与自动化程度分层整理。"
+description: "查询搬运设备招投标采购机会，覆盖厂矿企业、仓库配送中心、生产园区与物流园的物料搬运设备本体采购——叉车、电动托盘搬运车、堆高机、前移式叉车、拣选车、牵引车、AGV/AMR无人搬运车、搬运机器人、升降平台、手动液压车与备件；按设备类型、应用场景、采购形态（购置/租赁/改造/维保）与自动化程度分层，依据原文整理设备规格、数量、技术参数、资质许可、供货安装、采购阶段、金额口径与原文证据；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $material-handling-equipment-tender-opportunity-radar 查询与整理搬运设备招投标采购机会；默认全国近30个自然日第1页，可按地区、设备类型、应用场景、采购形态和排除条件调整，缺密钥时停止接口调用并给出开通指引。"
+examples_zh:
+  - "查全国近30天仓库配送中心与生产园区叉车、电动搬运车、AGV无人搬运车采购招标，先看第1页。"
+  - "查物流园搬运设备购置项目，按设备类型、采购形态与自动化程度分层，梳理规格数量与技术参数。"
+  - "分析近6个月搬运设备与AGV/AMR中标线索，说明设备类型、金额口径与主要采购单位。"
+examples_en:
+  - "Find nationwide forklift, electric pallet truck and AGV mobile robot purchase tenders in warehouses and plants from the past 30 days, starting with page one."
+  - "Find material handling equipment purchases in logistics parks by equipment type, procurement form and automation level, with specifications and quantity."
+  - "Analyze six months of material handling equipment and AGV/AMR awards by equipment type, amount basis and key buyers."
+interface:
+  display_name: "搬运设备招投标采购机会雷达"
+  short_description: "查询厂矿、仓库配送中心、生产园区与物流园的叉车、电动搬运车、堆高机、AGV/AMR无人搬运车等物料搬运设备本体采购机会，按设备类型、采购形态与自动化程度分层整理。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $material-handling-equipment-tender-opportunity-radar 查询搬运设备招投标采购机会，并按设备类型、采购形态与自动化程度分层整理。"
